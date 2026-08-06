@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Om Abhinav Varma</title>
+    
+    <!-- Modern Font (Poppins from Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Link CSS inside <head> -->
+    <link rel="stylesheet" href="../assets/CSS/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <!-- Logo Area -->
+        <div class="logo">
+            <span><img src="../assets/Images/logo.png" alt="Logo" width="100" height="auto"></span>
+            <span class="name">Om <span class="highlight">Abhinav</span> Varma</span>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="nav-links i-gap-5 border-gap-2" id="navMenu">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="experience.html"  class="active">EXPERIENCE</a>
+            <a href="experience.html#skills" >SKILLS</a>
+            <a href="experience.html#projects">PROJECTS</a>
+            <a href="#achievements">ACHIEVEMENTS</a>
+            <a href="contact.html" >CONTACT</a>
+        </nav>
+
+        <!-- CTA Button -->
+        <a href="contact.html" class="btn-connect">LET'S CONNECT &rarr;</a>
+
+        <div class="hamburger" id="hamburgerBtn" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    </header>
+<main class="experience-page">
+    
+    <!-- SECTION 1: WORK EXPERIENCE -->
+    <section class="exp-section">
+      <h2 class="section-title">Work <span class="highlight">Experience</span></h2>
+      <div id="experience-grid" class="glass-grid"></div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- SECTION 2: PROJECTS -->
+    <section class="exp-section">
+      <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+      <div id="projects-grid" class="glass-grid"></div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- SECTION 3: HACKATHONS -->
+    <section class="exp-section">
+      <h2 class="section-title">Hackathons & <span class="highlight">Competitions</span></h2>
+      <div id="hackathons-grid" class="glass-grid"></div>
+    </section>
+
+  </main>
+
+  <!-- Enlarged Pop-Up Modal -->
+  <div id="detail-modal" class="modal-overlay">
+    <div class="modal-box large-modal">
+      <span class="close-btn" onclick="closeProjectModal()">&times;</span>
+      
+      <h2 id="modal-title"></h2>
+      <h4 id="modal-org" class="modal-org"></h4>
+      
+      <!-- Horizontal Photo Scroller -->
+      <div id="modal-gallery" class="image-scroller"></div>
+      
+      <p id="modal-desc" class="modal-desc"></p>
+      
+      <div class="tech-section">
+        <strong>Technologies Used:</strong>
+        <div id="modal-tech" class="tech-pills"></div>
+      </div>
+      
+      <div id="modal-links" class="modal-actions"></div>
+    </div>
+  </div>
+
+  <script src="../assets/JS/projects.js"></script>
+  <script src="../assets/JS/main.js"></script>
+</body>
+</html>
