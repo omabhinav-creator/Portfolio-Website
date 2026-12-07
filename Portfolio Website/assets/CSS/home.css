@@ -1,0 +1,56 @@
+/* ==========================================
+   HERO SECTION
+   ========================================== */
+.hero {
+    box-shadow: 0 15px 15px #ff6a002d;
+    align-items: center;
+    padding: 50px;
+    background-image: url("../Images/bg1.png");
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: right center;
+}
+
+.main-text {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #ffffff;
+    text-align: left;
+}
+
+
+/* ==========================================
+   ABOUT SECTION (HOME PAGE)
+   ========================================== */
+#about {
+    padding: 100px 20px 50px 20px; /* Adds breathing room around the whole section */
+    display: flex;
+    justify-content: center;
+}
+
+#about .glass-card {
+    margin: 0 auto;
+    max-width: 900px; /* Constrains the width so it doesn't stretch too far */
+    width: 95%;
+    height: auto; /* Overrides the grid's height:100% */
+    padding: 50px;
+    background: rgba(20, 20, 20, 0.6); /* Slightly darker for better text readability */
+    border: 1px solid rgba(255, 106, 0, 0.15); /* Subtle orange border match */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Soft shadow to lift it off the background */
+}
+
+/* Center the About Me heading */
+#about .glass-card h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+}
+
+/* Format the paragraphs for readability */
+#about .glass-card p {
+    color: #cccccc;
+    line-height: 1.8;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
